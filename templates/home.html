@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCT Image Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">OCT Detector</div>
+            <ul>
+                <li><a href="{{ url_for('home') }}">Home</a></li>
+                <li><a href="#" id="show-how-it-works">How It Works</a></li>
+
+                <li><a href="{{ url_for('signup_page') }}">Sign Up</a></li>
+                <li><a href="{{ url_for('login_page') }}">Log In</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Say No to Eye Diseases!</h1>
+            <p>Detect OCT abnormalities using AI-powered image analysis.</p>
+            <button onclick="window.location.href='{{ url_for('login_page') }}'">Get Your OCT Result</button>
+        </div>
+        <div class="hero-image">
+            <img src="{{ url_for('static', filename='machine.jpg') }}" alt="OCT Scan Illustration">
+        </div>
+    </section>
+
+    <section id="how-it-works">
+        <h2>How It Works</h2>
+        <p>Our AI-powered system analyzes OCT scans to detect eye diseases with precision.</p>
+        <p>1. Upload your OCT scan</p>
+        <p>2. AI-powered analysis in seconds</p>
+        <p>3. Get results with detailed insights</p>
+    </section>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
